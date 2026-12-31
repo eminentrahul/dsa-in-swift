@@ -28,8 +28,8 @@ No packages, no setup — just Swift.
 |---|--------|--------|
 | 01 | [Big-O Notation](Lessons/01-Big-O-Notation) | ✅ Done |
 | 02 | [Arrays & Two Pointers](Lessons/02-Arrays-and-Two-Pointers) | ✅ Done |
-| 03 | Strings & Hashing | 🔜 Next |
-| 04 | Linked Lists | Planned |
+| 03 | [Strings & Hashing](Lessons/03-Strings-and-Hashing) | ✅ Done |
+| 04 | Linked Lists | 🔜 Next |
 | 05 | Stacks & Queues | Planned |
 | 06 | Binary Search | Planned |
 | 07 | Sorting Algorithms | Planned |
